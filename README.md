@@ -163,7 +163,7 @@ the completed digits to `verify_otp`.
 acc = client.account()
 print("balance:", acc.saldo)
 
-topup = client.create_topup(100_000, 3)  # amount: 10000 | 100000 | 500000 | 1000000 | 2000000
+topup = client.create_topup(100_000, 3)  # amount: 10000 | 100000 | 500000 | 1000000 | 2000000 | 5000000
 print("pay at:", topup.payment_url)
 ```
 
