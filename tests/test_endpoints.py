@@ -621,7 +621,7 @@ def test_create_topup_invalid_amount(fake_server) -> None:
             "data": None,
             "error": {
                 "code": ERR_VALIDATION,
-                "message": "amount must be one of 10000, 100000, 500000, 1000000, 2000000",
+                "message": "amount must be one of 10000, 100000, 500000, 1000000, 2000000, 5000000",
             },
         },
     )
